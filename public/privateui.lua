@@ -1,4 +1,3 @@
--- LUAOBF-1O4BB | Obfuscated Lua script | 2026-11-29
 local function _d9rl4v(b,k)
   local n=#k
   if n==0 then return "" end
